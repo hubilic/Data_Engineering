@@ -1,0 +1,7 @@
+ticket_id,status,priority,waiting_minutes
+T1, OPEN ,urgent,15
+T2,open, NORMAL ,120
+T3,resolved,urgent,240
+T4, Open ,normal,119
+T5,open,normal,
+T6,open,urgent,

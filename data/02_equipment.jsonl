@@ -1,0 +1,6 @@
+{"asset_id":"A1","asset_type":" Laptop ","state":" in use "}
+{"asset_id":"A2","asset_type":"LAPTOP","state":"IN_USE"}
+{"asset_id":"A3","asset_type":" monitor ","state":" available "}
+{"asset_id":"A4","asset_type":"Monitor","state":null}
+{"asset_id":"A5","asset_type":" TABLET ","state":"repair"}
+{"asset_id":"A6","asset_type":"tablet","state":" REPAIR "}

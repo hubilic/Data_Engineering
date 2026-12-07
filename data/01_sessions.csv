@@ -1,0 +1,6 @@
+session_id,booked,capacity
+S1,18,20
+S2,25,20
+S3,,30
+S4,0,15
+S5,30,30
