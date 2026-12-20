@@ -9,4 +9,4 @@
 
 Imported from [Python_week10_11](https://github.com/hubilic/Python_week10_11) at commit `0342ae95b77e66c292784cfc63b3f3e83c4ba2f1`. Original exercise files are preserved.
 
-[Back to the course](../README.md)
+[Back to the course](../../README.md)

@@ -22,4 +22,4 @@ Some scripts require interactive input, and some exercise files are unfinished p
 
 Source: [Python_Foundations_DE](https://github.com/hubilic/Python_Foundations_DE). The imported module is named **Python Fundamental**; its original files are preserved.
 
-[Back to the course overview](../README.md)
+[Back to the course overview](../../README.md)
