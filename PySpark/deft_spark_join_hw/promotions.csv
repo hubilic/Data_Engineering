@@ -1,0 +1,6 @@
+promotion_id,product_id,valid_from,valid_to,status
+P1,A,2026-01-01,2026-01-10,active
+P2,A,2026-01-10,2026-01-20,active
+P3,A,2026-01-15,2026-01-25,disabled
+P4,B,2026-01-05,2026-01-15,active
+P5,C,2026-01-01,2026-01-31,disabled

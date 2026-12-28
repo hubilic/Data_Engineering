@@ -1,0 +1,12 @@
+payment_id,order_id,amount,status
+1,101,100,captured
+1,101,100,captured
+2,102,30,captured
+3,102,50,captured
+4,103,20,captured
+5,103,40,failed
+6,104,100,captured
+7,105,50,failed
+8,107,40,captured
+9,108,30,captured
+10,999,25,captured
